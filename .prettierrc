@@ -1,0 +1,136 @@
+{
+    "printWidth": 120,
+    "tabWidth": 4,
+    "useTabs": false,
+    "semi": true,
+    "singleQuote": true,
+    "quoteProps": "as-needed",
+    "jsxSingleQuote": false,
+    "trailingComma": "es5",
+    "bracketSpacing": true,
+    "bracketSameLine": false,
+    "arrowParens": "always",
+    "endOfLine": "lf",
+    "embeddedLanguageFormatting": "auto",
+    "htmlWhitespaceInsensitivity": "css",
+    "singleAttributePerLine": false,
+    "vueIndentScriptAndStyle": true,
+    "proseWrap": "preserve",
+    "overrides": [
+        {
+            "files": ["*.blade.php"],
+            "options": {
+                "parser": "html",
+                "printWidth": 120,
+                "tabWidth": 4,
+                "htmlWhitespaceInsensitivity": "ignore",
+                "singleAttributePerLine": true
+            }
+        },
+        {
+            "files": ["*.php"],
+            "options": {
+                "parser": "php",
+                "phpVersion": "8.2",
+                "tabWidth": 4,
+                "printWidth": 120,
+                "singleQuote": true,
+                "trailingCommaPHP": true,
+                "braceStyle": "psr-2"
+            }
+        },
+        {
+            "files": ["*.vue"],
+            "options": {
+                "parser": "vue",
+                "tabWidth": 4,
+                "printWidth": 120,
+                "singleQuote": true,
+                "vueIndentScriptAndStyle": true,
+                "singleAttributePerLine": true
+            }
+        },
+        {
+            "files": ["*.{js,mjs,cjs}"],
+            "options": {
+                "parser": "babel",
+                "tabWidth": 4,
+                "printWidth": 120,
+                "singleQuote": true,
+                "trailingComma": "es5"
+            }
+        },
+        {
+            "files": ["*.{ts,mts,cts}"],
+            "options": {
+                "parser": "typescript",
+                "tabWidth": 4,
+                "printWidth": 120,
+                "singleQuote": true,
+                "trailingComma": "es5"
+            }
+        },
+        {
+            "files": ["*.{jsx,tsx}"],
+            "options": {
+                "tabWidth": 4,
+                "printWidth": 120,
+                "singleQuote": true,
+                "jsxSingleQuote": false,
+                "trailingComma": "es5",
+                "singleAttributePerLine": true
+            }
+        },
+        {
+            "files": ["*.{css,scss,sass,less}"],
+            "options": {
+                "parser": "css",
+                "tabWidth": 4,
+                "printWidth": 120,
+                "singleQuote": false
+            }
+        },
+        {
+            "files": ["*.json"],
+            "options": {
+                "parser": "json",
+                "tabWidth": 2,
+                "printWidth": 80,
+                "trailingComma": "none"
+            }
+        },
+        {
+            "files": ["*.{yaml,yml}"],
+            "options": {
+                "parser": "yaml",
+                "tabWidth": 2,
+                "printWidth": 80,
+                "singleQuote": false
+            }
+        },
+        {
+            "files": ["*.md"],
+            "options": {
+                "parser": "markdown",
+                "printWidth": 80,
+                "proseWrap": "always",
+                "tabWidth": 2
+            }
+        },
+        {
+            "files": ["*.svg"],
+            "options": {
+                "parser": "html",
+                "tabWidth": 2,
+                "printWidth": 120
+            }
+        },
+        {
+            "files": ["package.json", "composer.json"],
+            "options": {
+                "tabWidth": 2,
+                "printWidth": 80
+            }
+        }
+    ]
+}
